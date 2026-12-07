@@ -40,7 +40,7 @@ dB = B_func(dI_coils)
 r = r_func(x, y)
 dr = dr_func(x, y)
 
-# IMPORTANT: Anomalous values removed - explain why.
+# Anomalous values removed
 remove_anom = [0, 1]
 B = np.delete(B,remove_anom)
 dB = np.delete(dB,remove_anom)
@@ -93,6 +93,7 @@ print(f'The values for r are: {r}\n ± {dr}\n')
 print(f'The values for e/m are: {em}\n ± {dem}\n')
 print(f'The mean for e/m is: {mean_em}\n ± {mean_dem}\n')
 
+# Creates a text file containing all relevant data and results.
 with open("exp_data.txt", "w") as f:
  f.write(
   f'Constants:\n'
